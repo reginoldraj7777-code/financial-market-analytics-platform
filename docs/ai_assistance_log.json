@@ -256,6 +256,29 @@
         "docs/dashboard_guide.md",
         "scripts/windows/README.md"
       ]
+    },
+    {
+      "id": "AI-20261215-README",
+      "title": "Investigation and dashboard documentation",
+      "date": "2026-12-15",
+      "tool": "ChatGPT / Codex",
+      "status": "Implemented",
+      "problem": "The API benchmark and the separate analytics dashboard needed clearer entry points.",
+      "prompt_excerpt": "Improve README presentation and technical documentation.",
+      "ai_contribution": [
+        "Separated the benchmark, local HTTP results and dashboard walkthrough. Added a latency histogram from the recorded requests."
+      ],
+      "human_decisions": [
+        "The owner requested a portfolio update and preservation of historical evidence."
+      ],
+      "verification": [
+        "Ran the offline pipeline, Python tests and preflight checks. Opened the Streamlit dashboard locally."
+      ],
+      "impact": "Readers can follow the review API or the offline dashboard independently.",
+      "artifacts": [
+        "README.md",
+        "portfolio/cover.webp"
+      ]
     }
   ],
   "prompt_library": [
